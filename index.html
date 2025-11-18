@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Correction QCM - Codage des nombres</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h1, h2 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        .question {
+            margin: 25px 0;
+            padding: 20px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            background: #f9f9f9;
+        }
+        .correct-answer {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .explanation {
+            background: #e2f0fb;
+            border-left: 4px solid #3498db;
+            padding: 10px 15px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Correction du QCM - Codage des nombres</h1>
+        <h2>Lycée ORT 2025/2026 - M. BLORFAN</h2>
+
+        <div class="question">
+            <h3>Question 1</h3>
+            <p>Quelle est la représentation binaire du nombre décimal 473 sur 16 bits ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 0000000110111001
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 473 ÷ 2 = 236 reste 1, 236 ÷ 2 = 118 reste 0, ... jusqu'à obtenir 111011001, complété à 16 bits
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 2</h3>
+            <p>Quelle est la représentation en complément à 2 sur 16 bits du nombre -1024 ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 1111110000000000
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 1024 = 0000010000000000, complément à 1 = 1111101111111111, +1 = 1111110000000000
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 3</h3>
+            <p>Quelle est la valeur décimale du nombre binaire 11101011 en complément à 2 ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> -21
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> Complément à 2 de 11101011 = 00010100 + 1 = 00010101 = 21, donc valeur = -21
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 4</h3>
+            <p>Selon la norme IEEE 754 simple précision, quelle est la représentation du nombre -12.625 ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 1 10000010 10010100000000000000000
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> -12.625 = -1100.101 = -1.100101 × 2³ → exposant = 130, mantisse = 100101...
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 5</h3>
+            <p>Quel message est codé par les codes ASCII étendu : 83, 121, 115, 116, 232, 109, 101 ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> Système
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 83=S, 121=y, 115=s, 116=t, 232=è, 109=m, 101=e
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 6</h3>
+            <p>Quel est le code couleur hexadécimal de la couleur RGB (75, 0, 130) ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> #4B0082
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 75 = 4B, 0 = 00, 130 = 82
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 7</h3>
+            <p>Quelle est la valeur décimale du nombre hexadécimal 3F8 ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 1016
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 3×256 + 15×16 + 8×1 = 768 + 240 + 8 = 1016
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 8</h3>
+            <p>Quel caractère correspond au code ASCII hexadécimal 2A ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> '*' (astérisque)
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 0x2A = 42 en décimal = caractère '*'
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 9</h3>
+            <p>Quelle est la représentation binaire du nombre hexadécimal A7D ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 101001111101
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> A=1010, 7=0111, D=1101 → 101001111101
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 10</h3>
+            <p>Quelle est la valeur hexadécimale du nombre binaire 1101101011010110 ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> DAD6
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 1101=D, 1010=A, 1101=D, 0110=6
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 11</h3>
+            <p>Quelle est la représentation en complément à 2 sur 12 bits du nombre -1000 ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 111000011000
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 1000 = 001111101000, complément à 1 = 110000010111, +1 = 110000011000
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 12</h3>
+            <p>Selon IEEE 754, quel est le nombre décimal représenté par : 0 10000100 11000000000000000000000 ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 54.0
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> Exposant = 132-127=5, mantisse = 1.11, donc 1.11 × 2⁵ = 110000 = 48 + 6 = 54
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 13</h3>
+            <p>Quel mot est codé par cette séquence ASCII : 067, 078, 073, 070 ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> CNIF
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 67=C, 78=N, 73=I, 70=F
+            </div>
+        </div>
+
+        <!-- NOUVELLE QUESTION 14 -->
+        <div class="question">
+            <h3>Question 14</h3>
+            <p>Quelle est la représentation en complément à 2 sur 8 bits du nombre décimal -42 ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 11010110
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 42 en binaire = 00101010, complément à 1 = 11010101, +1 = 11010110
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 15</h3>
+            <p>Quelle est la valeur décimale signée du nombre hexadécimal FFA3 (16 bits) ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> -93
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> FFA3 = 1111111110100011 → complément à 2 = 0000000001011101 = 93, donc -93
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 16</h3>
+            <p>Quel caractère spécial correspond au code ASCII 0x0A ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> Line Feed (nouvelle ligne)
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 0x0A = 10 en décimal = LF (Line Feed)
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 17</h3>
+            <p>Quelle est la représentation binaire du nombre décimal 0.6875 ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 0.1011
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 0.6875 × 2 = 1.375 → 1, 0.375 × 2 = 0.75 → 0, 0.75 × 2 = 1.5 → 1, 0.5 × 2 = 1.0 → 1
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 18</h3>
+            <p>Quelle est la valeur hexadécimale de l'opération : 0xB5 + 0x4A ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 0xFF
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> B5 = 181, 4A = 74, 181 + 74 = 255 = FF
+            </div>
+        </div>
+
+        <!-- NOUVELLE QUESTION 19 -->
+        <div class="question">
+            <h3>Question 19</h3>
+            <p>Quelle est la représentation binaire normalisée IEEE 754 du nombre décimal 0.1 (simple précision) ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 0 01111011 10011001100110011001101
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> 0.1 en binaire est une fraction périodique. La représentation IEEE 754 utilise l'arrondi pour obtenir la mantisse 10011001100110011001101 avec un exposant de 123 (soit 123-127 = -4).
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Question 20</h3>
+            <p>Quel code ASCII correspond au caractère 'DEL' (Delete) ?</p>
+            <div class="correct-answer">
+                <strong>Réponse correcte :</strong> 127
+            </div>
+            <div class="explanation">
+                <strong>Explication :</strong> Le caractère DELETE a le code ASCII 127 (0x7F)
+            </div>
+        </div>
+    </div>
+</body>
+</html>
